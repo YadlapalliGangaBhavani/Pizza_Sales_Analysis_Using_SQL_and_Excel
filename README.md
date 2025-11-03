@@ -94,4 +94,4 @@ All queries were executed using **SQL**, and results were visualized in **Excel 
 
 ---
 
-*Created by **Tejaswi** | Aspiring Data Analyst*  
+*Created by **Ganga**Aspiring Data Analyst*  
